@@ -41,7 +41,7 @@ export function Hero() {
           <TextGenerateEffect
             words="Grano."
             as="h1"
-            durationPerWord={90}
+            durationPerWord={70}
             className="mt-1 font-sans text-[2.75rem] font-extrabold leading-[1.05] tracking-tight text-balance sm:text-6xl lg:text-7xl gradient-text block"
           />
 
